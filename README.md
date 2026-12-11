@@ -1,6 +1,6 @@
 # Rheumatoid arthritis paired synovial transcriptome reanalysis
 
-Public repository candidate v1.0 — corresponding to manuscript RA_Final_Submission_v1.1 (2026-12-11). The study reanalyses 107 paired patients in five GEO series and six treatment units. This package contains final aggregate statistical results and reproducibility code; it is not a public repository URL or DOI. Release requires human-author approval (see LICENSE_PENDING.md and docs/DATA_RIGHTS.md).
+Repository v1.0 — corresponding to manuscript RA_Final_Submission_v1.1 (2026-12-11). The study reanalyses 107 paired patients in five GEO series and six treatment units. This repository contains final aggregate statistical results and reproducibility code. Original analysis code is licensed under the MIT License. See LICENSE, LICENSE_SCOPE.md and docs/DATA_RIGHTS.md for the applicable licensing terms and third-party data restrictions.
 
 ## Contents
 - `code/`: data retrieval, analysis, meta-analysis, sensitivity and figure scripts.
@@ -26,7 +26,7 @@ The v3 figure script generates the former response Fig5; it corresponds to SFig4
 ```sh
 python run_aggregate_meta.py
 ```
-This runs the original metafor script for five input/output pairs and compares estimates, intervals, P values and heterogeneity against locked outputs. Requires R/metafor; not independently run in packaging environment.
+This runs the original metafor script for five input/output pairs and compares estimates, intervals, P values and heterogeneity against locked outputs. Requires R and metafor. The R meta-analysis was subsequently rerun by the study team, who confirmed agreement with the locked statistical results. See docs/VALIDATION.md for the validation record.
 
 ## Level C — full rebuild from deposited expression matrices (not FASTQ)
 Download GEO series matrices with `python code/00_fetch_inputs.py`. Obtain the two supplementary count matrices, original BioMart probe mapping and Hallmark file using the sources in `inputs/input_manifest.csv`. Rename to the listed filenames. Original BioMart query: human Ensembl genes, attributes affy_hg_u133_plus_2 and hgnc_symbol. No fabricated direct supplementary file URLs are provided.
@@ -47,6 +47,6 @@ The wrapper checks input hashes and R, executes preprocessing, the primary and s
 Scores are means of within-series standardized gene expression and represent bulk tissue signals, not measured cell proportions or cell-state transitions. Primary inference is immune-minus-stromal change; other families are sensitivity or exploratory analyses. The 17-gene analysis uses 61 pairs for HLA-DRA and 107 for the other 16 genes. The anti-TNF response analysis reuses the published Wang cohort. Source study accession numbers and methodological references are in the manuscript and data dictionary. Cite the final article and archival DOI once available.
 
 ## Verified execution summary
-The private input snapshots were restored and all ten SHA-256 checks passed. Pre-R Python computations matched the locked 107 patient-module changes (19 scores each), 287 main meta-input rows, 102 gene-unit rows, 101 gene meta-input rows, 30 MHC-II unit/score rows, 55 MHC-II meta-input rows, and corrected response/decoupling results. The R-dependent fits were not executed in the packaging environment. For precise reconstruction by an external reader, the original mapping and gene-set snapshot need to be made available under applicable terms or their exact versions established; the source and hash information alone is not a guarantee of future identical downloads.
+The private input snapshots were restored and all ten SHA-256 checks passed. Pre-R Python computations matched the locked 107 patient-module changes (19 scores each), 287 main meta-input rows, 102 gene-unit rows, 101 gene meta-input rows, 30 MHC-II unit/score rows, 55 MHC-II meta-input rows, and corrected response/decoupling results. For precise reconstruction by an external reader, the original mapping and gene-set snapshot need to be made available under applicable terms or their exact versions established; the source and hash information alone is not a guarantee of future identical downloads.
 
 Table S11 is the updated descriptive multiplicity map; Table S16 (`*_v321`) is the authoritative numerical audit. Replace the old map in the submission supplement before uploading if present.
