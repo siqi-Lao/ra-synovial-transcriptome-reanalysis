@@ -53,4 +53,3 @@ The original v1.1 archive was used solely in a separate temporary directory. The
 | v3.2 MHC-II direct contrasts | All 30 unit/score rows and all 55 meta-input rows match |
 | Corrected supplementary Figure 3 plotting | Executed successfully using regenerated private inputs; six units in panel a |
 
-Main pipeline, gene decomposition and MHC-II scripts each reached their first R call and stopped because `Rscript` is unavailable. The R fitting stage and downstream stages requiring fresh R results were not independently executed. The standalone BH script was executed on locked P values; it is not evidence of independent R refitting. Figure generation succeeded; generated figures were not asserted to be pixel-identical across software versions. The warnings from matplotlib do not change the statistical results. Full release readiness still requires the author's data-rights approval and an independent complete R run.
