@@ -1,0 +1,7 @@
+unit,series,arm,platform,downloaded_samples_series,samples_in_analysis,independent_patients,pre_post_pairs
+GSE198520,GSE198520,anti-TNF,RNA-seq,92,92,46,46
+GSE97165,GSE97165,triple-DMARD,RNA-seq,38,38,19,19
+GSE24742,GSE24742,rituximab,GPL570,24,24,12,12
+GSE172188,GSE172188,abatacept,GPL570,20,20,10,10
+GSE45867_TCZ,GSE45867,tocilizumab,GPL570,40,24,12,12
+GSE45867_MTX,GSE45867,methotrexate,GPL570,40,16,8,8

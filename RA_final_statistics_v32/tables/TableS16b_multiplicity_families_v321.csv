@@ -1,0 +1,6 @@
+family,n_hypotheses,primary_multiplicity,v321_change
+F1 pooled marker-set change,5,nominal P in manuscript; post-hoc BH sensitivity in v3.2,none
+F2 direct marker-to-marker differences,4,pooled REML_HK nominal P; within-contrast BH across units already applied in v3,v3.2 TableS16 mistakenly listed 16 rows (4 contrasts x 4 estimators). Reduced to 4 REML_HK contrasts; BH q computed across these 4 as post-hoc sensitivity only.
+F3 response association,5 per unit,BH within unit (pre-specified v3),none
+F4 MHC-II removal sensitivity,6,descriptive; no BH,none
+F5 gene-level decomposition,17,BH within marker set (exploratory),18 -> 17 genes; within-set BH recomputed after GSE172188 and HLA-DRA zero-variance fixes; global 17-gene BH added as sensitivity; nominal P retained.

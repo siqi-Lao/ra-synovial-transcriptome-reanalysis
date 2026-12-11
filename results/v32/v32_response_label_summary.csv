@@ -1,0 +1,6 @@
+unit,n_patients,n_deposited,n_derived,responder_final,nonresponder_final,responder_93_sensitivity,nonresponder_93_sensitivity
+GSE172188,10,0,10,7,3,7,3
+GSE198520,46,46,0,32,14,32,14
+GSE24742,12,12,0,3,9,9,3
+GSE45867_MTX,8,0,8,4,4,4,4
+GSE45867_TCZ,12,0,12,11,1,11,1

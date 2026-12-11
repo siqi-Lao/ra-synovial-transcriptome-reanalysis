@@ -1,0 +1,6 @@
+unit,n_labeled,n_responder,n_nonresponder,included,reason
+GSE198520,46,32,14,True,
+GSE24742,12,3,9,True,
+GSE172188,10,7,3,True,
+GSE45867_TCZ,12,11,1,False,fewer than 2 patients in a response group; between-group effect not estimable
+GSE45867_MTX,8,4,4,True,

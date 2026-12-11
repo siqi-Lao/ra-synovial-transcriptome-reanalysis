@@ -1,0 +1,10 @@
+file,family,n_hypotheses,correction
+Table2_meta_primary.csv,"Primary immune-minus-stromal composite, 1 contrast",1,"Primary REML_HK; other estimators and fibroblast-only contrast sensitivity, not additional primary tests"
+Table2c_unit_effects.csv,Unit-level effects,6 per contrast,BH within contrast across six units
+Table3_subtype_meta.csv,Pooled marker-set changes (F1),5,Post hoc BH across five REML_HK P values
+Table5b_direct_differences_meta.csv,Direct pooled comparisons (F2),4,Post hoc BH across four REML_HK P values; alternative estimators are not additional hypotheses
+Table5_direct_differences_by_unit.csv,Direct unit-level comparisons,6 per contrast,BH within contrast across six units
+Table4_response_by_unit.csv,Exploratory response associations (F3),5 per estimable unit,BH across five marker sets within unit
+TableS7_decoupling_association.csv,Decoupling associations,Varies by test and estimability,BH within test type across estimable units; inspect source table
+TableS5b_HLADRhi_without_MHCII.csv,MHC-II removal (F4),6,Descriptive per-unit nominal P; no BH
+TableS15_gene_decomposition_meta_v321.csv,Constituent gene changes (F5),17,BH within marker set and post hoc BH across all 17 genes

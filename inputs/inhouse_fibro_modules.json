@@ -1,0 +1,75 @@
+{
+  "Fibro_structural_ECM": [
+    "COL1A1",
+    "COL1A2",
+    "COL3A1",
+    "COL5A1",
+    "COL6A1",
+    "COL6A2",
+    "DCN",
+    "LUM",
+    "COL6A3"
+  ],
+  "Fibro_pathogenic_activated": [
+    "FAP",
+    "ACTA2",
+    "PDGFRB",
+    "THY1",
+    "NOTCH3",
+    "MMP3",
+    "MMP13",
+    "IL6",
+    "CXCL8",
+    "CCL2",
+    "CXCL12"
+  ],
+  "Fibro_fibrogenic_COMP": [
+    "COMP",
+    "COL1A1",
+    "COL3A1",
+    "COL5A1",
+    "COL6A1",
+    "TNC",
+    "POSTN",
+    "ACTA2",
+    "TGFB1",
+    "CTGF",
+    "COL8A1",
+    "MMP13"
+  ],
+  "T_cell": [
+    "CD3D",
+    "CD3E",
+    "CD2",
+    "IL7R",
+    "CD8A",
+    "CD4",
+    "FOXP3"
+  ],
+  "B_cell_plasma": [
+    "MS4A1",
+    "CD79A",
+    "CD79B",
+    "CD19",
+    "MZB1",
+    "JCHAIN",
+    "IGHG1",
+    "IGKC"
+  ],
+  "Myeloid": [
+    "CD68",
+    "CD163",
+    "FCGR3A",
+    "S100A8",
+    "S100A9",
+    "CD14",
+    "IL1B"
+  ],
+  "HLA_class_II": [
+    "HLA-DRA",
+    "HLA-DRB1",
+    "HLA-DPA1",
+    "HLA-DPB1",
+    "CD74"
+  ]
+}

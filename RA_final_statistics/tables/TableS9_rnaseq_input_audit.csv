@@ -1,0 +1,3 @@
+unit,file,n_genes,n_samples,min_value,max_value,integer_fraction,zero_fraction,library_size_min_M,library_size_median_M,library_size_max_M,deposited_type,transformation_applied
+GSE198520,GSE198520_counts.txt.gz,19187,92,0.0,538221.0,1.0,0.0799850895420586,0.355662,0.836792,4.636374,"featureCounts gene counts (Subread 1.4.5, GRCh38.85)","log2(CPM+1); CPM = counts / column total * 1e6; no TMM, no quantile normalisation, no gene filtering"
+GSE97165,GSE97165_counts.txt.gz,25227,38,0.0,11476458.0,0.8842030155660289,0.146993718092353,27.16982976,33.477990455,55.94022713,"RSEM expected counts (RSEM 1.2.14, hg19)","log2(CPM+1); CPM = counts / column total * 1e6; no TMM, no quantile normalisation, no gene filtering"

@@ -1,0 +1,16 @@
+marker_set,inhouse_module,n_marker,n_inhouse,n_intersect,genes,jaccard,frac_marker_covered
+LIT_HLADRhi_CXCL12,Fibro_pathogenic_activated,4,11,2,CXCL12;IL6,0.15384615384615385,0.5
+LIT_HLADRhi_CXCL12,Fibro_fibrogenic_COMP,4,12,0,,0.0,0.0
+LIT_HLADRhi_CXCL12,Fibro_structural_ECM,4,9,0,,0.0,0.0
+LIT_CD34_MFAP5,Fibro_pathogenic_activated,4,11,0,,0.0,0.0
+LIT_CD34_MFAP5,Fibro_fibrogenic_COMP,4,12,0,,0.0,0.0
+LIT_CD34_MFAP5,Fibro_structural_ECM,4,9,0,,0.0,0.0
+LIT_PRG4_lining,Fibro_pathogenic_activated,4,11,1,MMP3,0.07142857142857142,0.25
+LIT_PRG4_lining,Fibro_fibrogenic_COMP,4,12,0,,0.0,0.0
+LIT_PRG4_lining,Fibro_structural_ECM,4,9,0,,0.0,0.0
+LIT_DKK3_COMP,Fibro_pathogenic_activated,3,11,0,,0.0,0.0
+LIT_DKK3_COMP,Fibro_fibrogenic_COMP,3,12,1,COMP,0.07142857142857142,0.3333333333333333
+LIT_DKK3_COMP,Fibro_structural_ECM,3,9,0,,0.0,0.0
+LIT_POSTN_high,Fibro_pathogenic_activated,2,11,0,,0.0,0.0
+LIT_POSTN_high,Fibro_fibrogenic_COMP,2,12,2,COL1A1;POSTN,0.16666666666666666,1.0
+LIT_POSTN_high,Fibro_structural_ECM,2,9,1,COL1A1,0.1,0.5

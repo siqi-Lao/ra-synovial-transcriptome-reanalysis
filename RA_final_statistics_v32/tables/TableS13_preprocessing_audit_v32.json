@@ -1,0 +1,48 @@
+{
+  "probe_collapse": {
+    "GSE24742": {
+      "n_probe_rows_in": 54675,
+      "n_probe_rows_mapped": 42299,
+      "n_unique_genes": 20894,
+      "n_probes_discarded": 21405,
+      "max_probes_per_gene": 15
+    },
+    "GSE172188": {
+      "n_probe_rows_in": 54675,
+      "n_probe_rows_mapped": 42299,
+      "n_unique_genes": 20894,
+      "n_probes_discarded": 21405,
+      "max_probes_per_gene": 15
+    },
+    "GSE45867": {
+      "n_probe_rows_in": 54675,
+      "n_probe_rows_mapped": 42299,
+      "n_unique_genes": 20894,
+      "n_probes_discarded": 21405,
+      "max_probes_per_gene": 15
+    }
+  },
+  "scale": {
+    "GSE198520": "featureCounts gene counts (Subread 1.4.5, GRCh38.85); 100.0% of values integer; library size 0.36-4.64 M per sample (median 0.84 M); transformed to log2(CPM+1), no TMM, no quantile normalisation, no gene filtering",
+    "GSE97165": "RSEM expected counts (RSEM 1.2.14, hg19); 88.4% of values integer; library size 27.17-55.94 M per sample (median 33.48 M); transformed to log2(CPM+1), no TMM, no quantile normalisation, no gene filtering",
+    "GSE24742": "linear intensity (min=0.04, median=28.33, max=63183.5); log2(x+1) applied once",
+    "GSE172188": "already log2 (min=-8.91, median=0.00, max=8.2); used as deposited",
+    "GSE45867": "already log2 (min=-8.90, median=0.00, max=10.9); used as deposited"
+  },
+  "series": {
+    "GSE198520": "inputs/GSE198520_series_matrix.txt.gz",
+    "GSE97165": "inputs/GSE97165_series_matrix.txt.gz",
+    "GSE24742": "inputs/GSE24742_series_matrix.txt.gz",
+    "GSE172188": "inputs/GSE172188_series_matrix.txt.gz",
+    "GSE45867": "inputs/GSE45867_series_matrix.txt.gz"
+  },
+  "gene_index_unique_after_collapse": true,
+  "rna_seq_input": "GSE198520 = featureCounts integer counts (100% integer-valued; library sizes 0.36-4.64 M); GSE97165 = RSEM expected counts (88.4% integer-valued; library sizes 27.2-55.9 M). Both transformed once to log2(CPM+1). See TableS9_rnaseq_input_audit.csv for the per-series records.",
+  "meta_engine": "metafor 4.x: REML + Hartung-Knapp (primary); DL + HK; DL + t; FE",
+  "module_accounting": "19 modules are scored and coverage-audited; HALL_Interferon_Alpha_Response is computed but enters no contrast, so 18 non-duplicate modules appear in the contrast definitions (TableS5_module_definitions.csv).",
+  "v32_repairs": [
+    "A1: GSE24742 response grouping fixed to Good(3) vs Moderate+Poor(9); 9/3 moved to a separate sensitivity table.",
+    "A2: mean decoupling index emitted for all six units irrespective of response estimability.",
+    "A3: CD34 LOGO range corrected; MHC-II per-unit results annotated; stale RNA-seq aggregate replaced; absolute paths removed."
+  ]
+}

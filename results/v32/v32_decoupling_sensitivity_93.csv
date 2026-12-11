@@ -1,0 +1,7 @@
+unit,test,n,stat,p,n_responder,n_nonresponder,estimable,note
+GSE172188,SENSITIVITY 9/3 responder vs non-responder (Hedges g),10,0.39381081623437203,0.4344797264067652,7,3,True,Secondary only: Good+Moderate vs Poor. Not comparable with primary 3/9.
+GSE198520,SENSITIVITY 9/3 responder vs non-responder (Hedges g),46,0.26340044249743716,0.37808497318222445,32,14,True,Secondary only: Good+Moderate vs Poor. Not comparable with primary 3/9.
+GSE24742,SENSITIVITY 9/3 responder vs non-responder (Hedges g),12,-0.2176372122488359,0.6019383438626008,9,3,True,Secondary only: Good+Moderate vs Poor. Not comparable with primary 3/9.
+GSE45867_MTX,SENSITIVITY 9/3 responder vs non-responder (Hedges g),8,-0.47701007898055836,0.4780683686250852,4,4,True,Secondary only: Good+Moderate vs Poor. Not comparable with primary 3/9.
+GSE45867_TCZ,SENSITIVITY 9/3 responder vs non-responder (Hedges g),12,,,11,1,False,Secondary 9/3; group too small
+GSE97165,SENSITIVITY 9/3 responder vs non-responder (Hedges g),19,,,0,0,False,Secondary 9/3; group too small

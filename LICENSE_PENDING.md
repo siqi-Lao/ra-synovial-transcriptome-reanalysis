@@ -1,0 +1,2 @@
+# Release rights pending author approval
+No new open-source license is granted by this packaging step. Before public upload, the human authors and other rights holders must confirm that they have authority to release the code and study-derived outputs and choose a license (e.g., MIT for author-owned code). Third-party data and gene sets retain their own terms. Do not assign an author name or a license without confirmation.

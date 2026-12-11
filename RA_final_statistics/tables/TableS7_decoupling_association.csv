@@ -1,0 +1,22 @@
+unit,test,n,stat,p,estimable,note,n_responder,n_nonresponder,ci_lo,ci_hi,p_bh
+GSE172188,mean decoupling index,10,-0.45725008983176185,0.06134455565926591,True,all six units; independent of response group sizes,,,,,0.07361346679111909
+GSE172188,spearman ordinal response vs decoupling,10,-0.08989331499509894,0.8049397071611514,,,,,,,0.9764663216072282
+GSE172188,spearman delta DAS28 vs decoupling,10,0.048632443494405174,0.8938677821006588,,,,,,,0.8938677821006588
+GSE172188,responder vs non-responder (Hedges g),10,0.39381081623437203,0.4344797264067652,True,,7.0,3.0,-0.9724138037257557,1.7600354361944999,0.6374244915001136
+GSE198520,mean decoupling index,46,-0.2518695658676283,0.005021435327312726,True,all six units; independent of response group sizes,,,,,0.010042870654625452
+GSE198520,spearman ordinal response vs decoupling,46,-0.004472512807162979,0.9764663216072282,,,,,,,0.9764663216072282
+GSE198520,spearman delta DAS28 vs decoupling,46,0.09855593482924065,0.5146383333597581,,,,,,,0.6861844444796774
+GSE198520,responder vs non-responder (Hedges g),46,0.26340044249743716,0.37808497318222445,True,,32.0,14.0,-0.3670587102887313,0.8938595952836057,0.6374244915001136
+GSE24742,mean decoupling index,12,-0.2707611522214162,0.014669052839934927,True,all six units; independent of response group sizes,,,,,0.02200357925990239
+GSE24742,spearman ordinal response vs decoupling,12,-0.1365577483997838,0.6721567258154104,,,,,,,0.9764663216072282
+GSE24742,responder vs non-responder (Hedges g),12,-0.31238390121355564,0.764061426981247,True,,3.0,9.0,-1.6262033923185923,1.001435589891481,0.764061426981247
+GSE45867_MTX,mean decoupling index,8,-0.32252599126146664,0.16006884184148124,True,all six units; independent of response group sizes,,,,,0.16006884184148124
+GSE45867_MTX,spearman ordinal response vs decoupling,8,-0.3857583749052298,0.3452553199103344,,,,,,,0.9764663216072282
+GSE45867_MTX,spearman delta DAS28 vs decoupling,8,-0.30952380952380953,0.4556448907375821,,,,,,,0.6861844444796774
+GSE45867_MTX,responder vs non-responder (Hedges g),8,-0.47701007898055836,0.4780683686250852,True,,4.0,4.0,-1.8889742058002703,0.9349540478391537,0.6374244915001136
+GSE45867_TCZ,mean decoupling index,12,-0.7761209241726724,0.00023900375507545247,True,all six units; independent of response group sizes,,,,,0.0014340225304527148
+GSE45867_TCZ,spearman ordinal response vs decoupling,12,0.2272377595477303,0.4775381076442126,,,,,,,0.9764663216072282
+GSE45867_TCZ,spearman delta DAS28 vs decoupling,12,0.5524475524475525,0.06251148327961524,,,,,,,0.25004593311846096
+GSE45867_TCZ,responder vs non-responder (Hedges g),12,,,False,fewer than 2 patients in a response group,11.0,1.0,,,
+GSE97165,mean decoupling index,19,-0.5575776810223613,0.000999728839622017,True,all six units; independent of response group sizes,,,,,0.002999186518866051
+GSE97165,responder vs non-responder (Hedges g),19,,,False,fewer than 2 patients in a response group,0.0,0.0,,,

@@ -1,0 +1,11 @@
+filename,bytes,sha256,source,included
+GPL570_biomart.tsv,13061663,35ca822529bedc4c7603f62ec942013afe93d5abde113a7728650221c363d1a6,https://www.ensembl.org/biomart/martservice,False
+GSE172188_series_matrix.txt.gz,5443037,111c792ee2683cbd0b8ba31b96e0fd463c0ec76ec3a4ce53f80b20a8cf527601,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE172nnn/GSE172188/matrix/GSE172188_series_matrix.txt.gz,False
+GSE198520_counts.txt.gz,1860056,745fbae6a92b4dcbdbdf972af24d18901de4265894a8d0c00a386dbc08de404b,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE198520,False
+GSE198520_series_matrix.txt.gz,9562,93413a2dcbb8db3f200c547b57702a3aa90dabe4d3ca53ccc1e4c6e7ade771ff,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE198nnn/GSE198520/matrix/GSE198520_series_matrix.txt.gz,False
+GSE24742_series_matrix.txt.gz,4985061,2eb5a5a619b28f36f245dc08e464024798c96c18db779ebec897c9ed8b491550,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE24nnn/GSE24742/matrix/GSE24742_series_matrix.txt.gz,False
+GSE45867_series_matrix.txt.gz,10704021,1aba8c9047a5f93aa87b8ede305178a532f1db1893b85c973c4b1e217f473e05,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE45nnn/GSE45867/matrix/GSE45867_series_matrix.txt.gz,False
+GSE97165_counts.txt.gz,1632704,34551ba3a2a157ac6624757726a01dd8a1e60497cb3f0f8ccab4df63078f302e,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97165,False
+GSE97165_series_matrix.txt.gz,3492,0e3415c660d06983615d0e9b4b3e950d3d9106fb9a699cb1ea24c16220104937,https://ftp.ncbi.nlm.nih.gov/geo/series/GSE97nnn/GSE97165/matrix/GSE97165_series_matrix.txt.gz,False
+hallmark_enrichr.txt,44235,4275592957a1587652092bb398cf77216fde5b8daa2aedaa0e016f7d10bbdb81,https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=MSigDB_Hallmark_2020,False
+inhouse_fibro_modules.json,958,d777c43ceb092cafe98efa3e94fa40afa8f2a31597f1067633925bdeed9759b2,Study-defined module file (included),True

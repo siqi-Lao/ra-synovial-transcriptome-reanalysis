@@ -1,0 +1,11 @@
+{
+  "release": "RA_Public_Repository_v1.0",
+  "date": "2026-12-11",
+  "status": "release candidate, not published",
+  "manuscript": "RA_Final_Submission_v1.1",
+  "source_archive": "RA_Final_Submission_v1.1/Reproducibility_Package.zip",
+  "source_archive_sha256": "25bf8c2e68d3135f1cc2625e406b0d5d70fc2f7add54015bf774178ac8624d9c",
+  "numerical_lock": "Phase7 v3.2 + v3.2.1",
+  "R_independent_refit": false,
+  "python_pre_R_matches": true
+}
